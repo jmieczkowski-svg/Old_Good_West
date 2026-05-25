@@ -1,0 +1,14 @@
+{
+	"version": 1,
+	"changelists": [
+		{
+			"guid": "00000000000000000000000000000000",
+			"description": "Default Uncontrolled Changelist",
+			"files": [
+				"C:/Users/jmieczko/Downloads/mojprojekt2/Old_Good_West/MojProjekt2/Content/_WildWest/_WildWest_Characters/Edge.uasset",
+				"C:/Users/jmieczko/Downloads/mojprojekt2/Old_Good_West/MojProjekt2/Content/_WildWest/_WildWest_Characters/Material_002.uasset",
+				"C:/Users/jmieczko/Downloads/mojprojekt2/Old_Good_West/MojProjekt2/Content/_WildWest/_WildWest_Characters/player.uasset"
+			]
+		}
+	]
+}
